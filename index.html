@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Love Letter</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: radial-gradient(circle at top, #ff9a9e, #fad0c4);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Floating hearts background */
+.bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.bg span {
+    position: absolute;
+    bottom: -50px;
+    font-size: 22px;
+    opacity: 0.35;
+    animation: floatUp linear infinite;
+}
+
+@keyframes floatUp {
+    from { transform: translateY(0); opacity: 1; }
+    to { transform: translateY(-120vh); opacity: 0; }
+}
+
+/* Letter */
+.letter {
+    position: relative;
+    width: 88%;
+    max-width: 720px;
+    height: 80vh;
+    background: #fff;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 25px 55px rgba(0,0,0,0.35);
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.1rem;
+    line-height: 1.55;
+    color: #333;
+    opacity: 0;
+    transform: translateY(40px) scale(0.96);
+    animation: reveal 2.8s ease forwards;
+}
+
+@keyframes reveal {
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Scroll area */
+.content {
+    height: 100%;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+/* Smooth scroll */
+.content::-webkit-scrollbar {
+    width: 6px;
+}
+.content::-webkit-scrollbar-thumb {
+    background: #ff8fab;
+    border-radius: 10px;
+}
+
+/* Glow words */
+.glow {
+    color: #e63946;
+    text-shadow: 0 0 6px #ff4d6d, 0 0 14px #ff758f;
+    animation: pulse 2s infinite alternate;
+}
+
+@keyframes pulse {
+    from { text-shadow: 0 0 4px #ff4d6d; }
+    to { text-shadow: 0 0 10px #ff758f, 0 0 20px #ff8fab; }
+}
+
+/* Heart */
+.heart {
+    text-align: center;
+    font-size: 3rem;
+    margin: 18px 0;
+    animation: beat 1s infinite;
+}
+
+@keyframes beat {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.25); }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background -->
+<div class="bg">
+    <span style="left:10%; animation-duration:18s;">💗</span>
+    <span style="left:25%; animation-duration:22s;">💕</span>
+    <span style="left:40%; animation-duration:20s;">💖</span>
+    <span style="left:55%; animation-duration:24s;">❤️</span>
+    <span style="left:70%; animation-duration:19s;">💘</span>
+    <span style="left:85%; animation-duration:26s;">🌷</span>
+</div>
+
+<!-- Letter -->
+<div class="letter">
+<div class="content">
+
+<span class="glow">Heyy, Harshika</span> 💗  
+I’m sryy, <span class="glow">babyy</span> 🥹  
+Whatever I did was just a mazak mlm 🫠  
+I never meant to make you feel unloved, cutu 🌷  
+
+I love uhh so much 💖✨ and I’m really, really sryyy 🫶  
+You matter to meh more than my ego — nothing over uhh sweetie 🥹🫶  
+More than a laugh 🫠  
+More than anything silly I could ever do ⭐  
+
+I just wanna be with you 🫶  
+And I promise I’ll never break yo heart 💓  
+Because yo heart is something very precious to meh 🥹✨  
+You are very precious to meh 🌷  
+
+Being with you makes me feel chosen by fate ⭐  
+Loving you makes me feel lucky 🍀💗  
+And staying with you feels like something I want  
+for every version of my future ♾️✨  
+
+I’m blessed because I love you 💖  
+And I love you because you are you 🫶  
+Always. ♡ 🥹  
+
+I feel blessed not because life is perfect ✨  
+but because <span class="glow">you’re in it</span> 💗  
+
+Your laugh 🫠, your care 🌷, the way you stay —  
+they all feel like little gifts  
+my heart gets every single day 💓⭐  
+
+So this is just a little apology… 🥹  
+and a lot of love 💖💗  
+
+<span class="glow">Harshika</span>, you mean the world to me 🌍✨  
+I’m afraid of losing you 🥹  
+because my heart wants you forever ♾️💓  
+
+Loving you adds something special to my life 💖  
+something I can’t explain in words 🫶✨  
+
+If I had one lifetime wish ⭐  
+it would be to love you in every lifetime ♾️💗  
+
+You came into my life quietly 🌷  
+but you became the loudest beat in my heart 💓🥹  
+
+I’ll never leave you 🫶  
+and you’ll never feel unloved by meh, baby 💗  
+
+My <span class="glow">LOML</span> 💖  
+ILYSM, <span class="glow">HARSHI</span> 😭🫶✨  
+
+<div class="
